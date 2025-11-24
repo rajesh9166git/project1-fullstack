@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Campus Leave System</title>
+  </head>
+  <body>
+    <h2>Campus Resource & Leave Management System</h2>
+
+    <div>
+      <input id="user" placeholder="Enter your name" />
+      <input id="days" type="number" placeholder="Days" />
+      <input id="reason" placeholder="Reason" />
+      <button onclick="requestLeave()">Request Leave</button>
+    </div>
+
+    <br>
+    <button onclick="loadAll()">Load All Requests</button>
+    <pre id="output"></pre>
+
+    <script src="app.js"></script>
+  </body>
+</html>
